@@ -4,6 +4,7 @@ import cors from "cors";
 
 import authRoutes from "./routes/auth.routes.js";
 
+//test commit
 const app = express();
 const PORT = process.env.PORT || 5000;
 

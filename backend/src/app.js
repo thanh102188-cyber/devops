@@ -5,6 +5,7 @@ import cors from "cors";
 import newsRoutes from "./routes/news.routes.js";
 import pagesRoutes from "./routes/pages.routes.js";
 
+//test commit
 const app = express();
 const PORT = process.env.PORT || 4000;
 
